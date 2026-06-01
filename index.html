@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="瀑布志：探索世界著名瀑布的自然地理故事、规模与旅行灵感。"
+    />
+    <title>瀑布志 · 世界名瀑探索</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Noto+Sans+SC:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero" id="top">
+      <nav class="nav">
+        <a class="brand" href="#top" aria-label="瀑布志首页">
+          <span class="brand-mark">瀑</span>
+          <span>瀑布志</span>
+        </a>
+        <div class="nav-links">
+          <a href="#explore">探索名瀑</a>
+          <a href="#numbers">数字档案</a>
+          <a href="#guide">观瀑指南</a>
+        </div>
+        <a class="nav-cta" href="#explore">开始漫游 <span>↗</span></a>
+      </nav>
+
+      <div class="hero-content">
+        <p class="eyebrow light">FIELD NOTES · VOL. 01</p>
+        <h1>循水而行<br /><em>听见</em>世界的回声</h1>
+        <p class="hero-intro">
+          从落差 979 米的天使瀑布，到横跨国境的伊瓜苏水幕。<br />
+          一起抵达地球最壮阔的水之现场。
+        </p>
+        <a class="hero-button" href="#explore">
+          <span class="play-icon">↓</span>
+          <span>向下探索</span>
+        </a>
+      </div>
+
+      <div class="hero-side">
+        <span>08° 41′ S · 63° 36′ W</span>
+        <span>ANGEL FALLS · VENEZUELA</span>
+      </div>
+
+      <div class="hero-stats">
+        <div>
+          <strong>979</strong>
+          <span>米<br />世界最高落差</span>
+        </div>
+        <div>
+          <strong>02</strong>
+          <span>季节<br />水量截然不同</span>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="intro-section section-shell">
+        <div>
+          <p class="eyebrow">WATERFALL ATLAS</p>
+          <h2>水，总会找到<br /><em>自己的路</em></h2>
+        </div>
+        <div class="intro-copy">
+          <p>
+            瀑布是河流遇见悬崖时的自由落体，也是山川、地质与时间共同留下的笔迹。
+            每一道水幕都有自己的性格：或雷霆万钧，或纤细如线。
+          </p>
+          <p class="intro-note">向下浏览，认识 8 处值得被记住的世界名瀑。</p>
+        </div>
+      </section>
+
+      <section class="featured section-shell">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">EDITOR'S PICK</p>
+            <h2>今日焦点</h2>
+          </div>
+          <p>一处瀑布，一段地球的叙事。</p>
+        </div>
+
+        <article class="feature-card">
+          <div class="feature-photo">
+            <img
+              src="https://commons.wikimedia.org/wiki/Special:FilePath/Iguazu_Falls_(6038205940).jpg?width=1400"
+              alt="层叠而下的伊瓜苏瀑布"
+            />
+            <span class="photo-index">01 / 08</span>
+          </div>
+          <div class="feature-copy">
+            <span class="region-tag">南美洲 · 巴西 / 阿根廷</span>
+            <h3>伊瓜苏瀑布</h3>
+            <p class="latin">Iguazú Falls</p>
+            <p class="feature-description">
+              约 275 道瀑布沿着玄武岩断层铺开，丰水期仿佛整片森林突然裂开。
+              最著名的“魔鬼咽喉”呈 U 字形，水雾终日悬浮在峡谷上方。
+            </p>
+            <a
+              class="image-source"
+              href="https://commons.wikimedia.org/wiki/File:Iguazu_Falls_(6038205940).jpg"
+              target="_blank"
+              rel="noreferrer"
+            >查看图片来源 ↗</a>
+            <div class="feature-facts">
+              <div><span>宽度</span><strong>2.7 km</strong></div>
+              <div><span>最大落差</span><strong>82 m</strong></div>
+              <div><span>最佳季节</span><strong>MAR — MAY</strong></div>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <section class="explore section-shell" id="explore">
+        <div class="section-heading explore-heading">
+          <div>
+            <p class="eyebrow">EXPLORE THE COLLECTION</p>
+            <h2>世界名瀑图鉴</h2>
+          </div>
+          <p>按地域漫游，找到下一处想亲眼看见的水幕。</p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="按地区筛选瀑布">
+          <button class="filter active" data-region="全部">全部</button>
+          <button class="filter" data-region="南美洲">南美洲</button>
+          <button class="filter" data-region="非洲">非洲</button>
+          <button class="filter" data-region="北美洲">北美洲</button>
+          <button class="filter" data-region="欧洲">欧洲</button>
+          <button class="filter" data-region="亚洲">亚洲</button>
+        </div>
+
+        <div class="waterfall-grid" id="waterfall-grid"></div>
+      </section>
+
+      <section class="numbers" id="numbers">
+        <div class="section-shell numbers-inner">
+          <p class="eyebrow light">BY THE NUMBERS</p>
+          <h2>关于瀑布的<br /><em>三个尺度</em></h2>
+          <div class="number-grid">
+            <div>
+              <strong>979<span>m</span></strong>
+              <p>天使瀑布总落差<br /><small>约等于 3 座埃菲尔铁塔</small></p>
+            </div>
+            <div>
+              <strong>2.7<span>km</span></strong>
+              <p>伊瓜苏瀑布群宽度<br /><small>约 25 个足球场首尾相连</small></p>
+            </div>
+            <div>
+              <strong>168<span>k</span></strong>
+              <p>维多利亚瀑布丰水期每分钟水量<br /><small>单位：立方米</small></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="guide section-shell" id="guide">
+        <div class="guide-copy">
+          <p class="eyebrow">FIELD GUIDE</p>
+          <h2>如何读懂<br /><em>一座瀑布</em></h2>
+          <p>
+            不必只追求“最大”与“最高”。观察水幕的形态、岩层走向和季节水量，
+            你会看见每座瀑布独一无二的节奏。
+          </p>
+          <a href="#explore">回到图鉴 <span>↑</span></a>
+        </div>
+        <div class="guide-list">
+          <article>
+            <span>01</span>
+            <div>
+              <h3>看形态</h3>
+              <p>单级直落、层叠或帘幕状，决定了瀑布最直观的性格。</p>
+            </div>
+          </article>
+          <article>
+            <span>02</span>
+            <div>
+              <h3>听水量</h3>
+              <p>同一座瀑布在丰水期与旱季，可能像两个完全不同的世界。</p>
+            </div>
+          </article>
+          <article>
+            <span>03</span>
+            <div>
+              <h3>读岩层</h3>
+              <p>水流穿过坚硬与松软的岩层，漫长侵蚀塑造出悬崖。</p>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="section-shell footer-inner">
+        <a class="brand" href="#top">
+          <span class="brand-mark">瀑</span>
+          <span>瀑布志</span>
+        </a>
+        <p>一份写给山川与水流的数字图鉴</p>
+        <span>图片来自 WIKIMEDIA COMMONS 开放授权条目</span>
+      </div>
+    </footer>
+
+    <dialog class="detail-dialog" id="detail-dialog">
+      <button class="dialog-close" type="button" aria-label="关闭详情">×</button>
+      <div class="dialog-photo">
+        <img id="dialog-image" src="" alt="" />
+      </div>
+      <div class="dialog-content">
+        <span class="region-tag" id="dialog-region"></span>
+        <h2 id="dialog-name"></h2>
+        <p class="latin" id="dialog-latin"></p>
+        <p id="dialog-description"></p>
+        <a class="image-source" id="dialog-source" href="" target="_blank" rel="noreferrer">查看图片来源 ↗</a>
+        <div class="dialog-facts" id="dialog-facts"></div>
+      </div>
+    </dialog>
+
+    <script src="script.js"></script>
+  </body>
+</html>
